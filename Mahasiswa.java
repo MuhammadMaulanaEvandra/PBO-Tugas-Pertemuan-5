@@ -25,6 +25,7 @@ public class Mahasiswa {
         double uas = input.nextDouble();
 
         // kalau sesuai dengan soal, "(0.3 * tugas)" tapi sepertinya soalnya typo
+        
         // double nilaiAkhir = (0.1 * absen) + (0.2 * tugas) + (0.3 * tugas) + (0.4 * uas);
 
         double nilaiAkhir = (0.1 * absen) + (0.2 * tugas) + (0.3 * uts) + (0.4 * uas);
