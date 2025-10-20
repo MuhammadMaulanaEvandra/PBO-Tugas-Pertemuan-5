@@ -4,25 +4,25 @@ import java.util.Scanner;
 
 public class Mahasiswa {
     public static void main(String[] args){
-        Scanner sc = new Scanner(System.in);
+        Scanner input = new Scanner(System.in);
 
         System.out.print("NPM             : ");
-        String npm = sc.nextLine();
+        String npm = input.nextLine();
 
         System.out.print("Nama            : ");
-        String nama = sc.nextLine();
+        String nama = input.nextLine();
 
         System.out.print("Nilai Kehadiran : ");
-        double absen = sc.nextDouble();
+        double absen = input.nextDouble();
 
         System.out.print("Nilai Tugas     : ");
-        double tugas = sc.nextDouble();
+        double tugas = input.nextDouble();
 
         System.out.print("Nilai UTS       : ");
-        double uts = sc.nextDouble();
+        double uts = input.nextDouble();
 
         System.out.print("Nilai UAS       : ");
-        double uas = sc.nextDouble();
+        double uas = input.nextDouble();
 
         // kalau sesuai dengan soal, "(0.3 * tugas)" tapi sepertinya soalnya typo
         // double nilaiAkhir = (0.1 * absen) + (0.2 * tugas) + (0.3 * tugas) + (0.4 * uas);
